@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wi-Fi · Apartamento 2906 · Air Brooklin Residence</title>
+<meta name="theme-color" content="#0C1A2C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy-deep:#0C1A2C;--navy:#12273F;--navy-soft:#1B3553;--gold:#C6A35F;--gold-soft:#D9BE8A;
+--paper:#FAF7F1;--ink:#22344A;--muted:#62748A;--line:#E6DECD}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Jost',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;
+  min-height:100vh;display:flex;flex-direction:column}
+.hero{background:linear-gradient(160deg,var(--navy-soft) 0%,var(--navy) 38%,var(--navy-deep) 100%);
+  color:var(--paper);text-align:center;padding:54px 24px 46px;border-bottom:3px solid var(--gold)}
+.eyebrow{font-size:11px;letter-spacing:.32em;color:var(--gold-soft);font-weight:500;text-transform:uppercase}
+.ornament{display:flex;align-items:center;justify-content:center;gap:10px;margin:16px 0 18px}
+.ornament i{display:block;width:64px;height:1px;background:var(--gold);opacity:.75}
+.ornament b{display:block;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,8vw,48px)}
+h1 .g{color:var(--gold)}
+.hero p{font-weight:300;color:#C9D4E2;margin-top:12px;font-size:15.5px}
+.wrap{max-width:480px;margin:0 auto;padding:40px 18px 60px;width:100%;flex:1}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);
+  padding:8px 22px;border-radius:2px}
+.kv{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 0;border-bottom:1px solid var(--line)}
+.kv:last-child{border-bottom:none}
+.kv .k{font-weight:300;color:var(--muted);font-size:14px}
+.kv .v{font-weight:600;color:var(--navy);font-size:17px;letter-spacing:.03em}
+.copy{flex:none;background:var(--navy);color:var(--gold-soft);border:none;font-family:'Jost';
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;
+  padding:9px 14px;border-radius:2px;cursor:pointer}
+.speed{margin-top:18px;background:linear-gradient(160deg,var(--navy-soft),var(--navy-deep));
+  border:1px solid var(--gold);border-radius:2px;color:var(--paper);text-align:center;padding:24px 18px}
+.speed .num{font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:600;color:var(--gold-soft);line-height:1}
+.speed .lbl{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#C9D4E2;margin-top:8px;font-weight:500}
+.tip{font-size:13.5px;font-weight:300;color:var(--muted);margin-top:18px;text-align:center}
+footer{background:var(--navy-deep);color:#AEBCCD;text-align:center;padding:30px 24px;
+  border-top:1px solid rgba(198,163,95,.5)}
+footer .a{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-soft)}
+a.back{display:inline-block;margin-top:18px;color:var(--gold-soft);text-decoration:none;font-size:12px;
+  letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(198,163,95,.5);padding:8px 16px;border-radius:2px;font-weight:500}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="eyebrow">Apartamento 2906 · Air Brooklin Residence</div>
+  <div class="ornament"><i></i><b></b><i></i></div>
+  <h1>Conecte-se<span class="g">.</span></h1>
+  <p>Internet de alta velocidade para toda a sua estadia.</p>
+  <a class="back" href="estadia.html">← Guia da estadia</a>
+</div>
+
+<div class="wrap">
+  <div class="card">
+    <div class="kv"><span class="k">Rede Wi-Fi</span><span class="v">AP2906</span>
+      <button class="copy" onclick="cp('AP2906',this)">Copiar</button></div>
+    <div class="kv"><span class="k">Senha</span><span class="v">Brasil1975</span>
+      <button class="copy" onclick="cp('Brasil1975',this)">Copiar</button></div>
+  </div>
+
+  <div class="speed">
+    <div class="num">700&nbsp;Mbps</div>
+    <div class="lbl">Internet de alta velocidade</div>
+  </div>
+
+  <div class="tip">Dica: escaneando o QR Code da placa com a câmera do celular,
+  a conexão é feita automaticamente — sem digitar a senha.</div>
+</div>
+
+<footer><div class="a">Av. Santo Amaro, 4.800 · Brooklin · São Paulo</div></footer>
+
+<script>
+function cp(t,b){navigator.clipboard.writeText(t).then(()=>{b.textContent="Copiado ✓";
+setTimeout(()=>b.textContent="Copiar",1800)})}
+</script>
+</body>
+</html>
